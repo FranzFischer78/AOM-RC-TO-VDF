@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.0</TargetFramework>
+    <RootNamespace>AOM_RC_TO_VDF</RootNamespace>
+    <Authors>AOM RC TO VDF Franz Fischer</Authors>
+    <Company>AOM RC TO VDF Franz Fischer</Company>
+    <Product>AOM RC TO VDF</Product>
+  </PropertyGroup>
+
+</Project>
